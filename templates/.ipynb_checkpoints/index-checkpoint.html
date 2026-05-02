@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Segmentation</title>
+</head>
+<body>
+
+<h1>Customer Segmentation System</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    <h3>Upload CSV or Excel File</h3>
+    <input type="file" name="file" accept=".csv,.xlsx" required>
+    <button type="submit">Upload and Predict</button>
+</form>
+
+<h3 style="color:green;">{{ prediction }}</h3>
+
+<div>
+    {{ table | safe }}
+</div>
+
+</body>
+</html>
